@@ -1,0 +1,116 @@
+.<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyBot AI – Your Personal Learning Assistant</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css" />
+</head>
+<body>
+  <div id="app">
+
+    <!-- Sidebar -->
+    <aside id="sidebar">
+      <div id="sidebar-header">
+        <div id="logo">
+          <div class="logo-icon"><i class="ti ti-robot"></i></div>
+          <div>
+            <h1>StudyBot AI</h1>
+            <p>Personal Learning Assistant</p>
+          </div>
+        </div>
+      </div>
+
+      <nav id="mode-nav">
+        <p class="nav-label">Study Modes</p>
+        <button class="nav-btn active" data-mode="general">
+          <i class="ti ti-books" aria-hidden="true"></i>
+          <div>
+            <span>General</span>
+            <small>Open Q&amp;A on any topic</small>
+          </div>
+        </button>
+        <button class="nav-btn" data-mode="quiz">
+          <i class="ti ti-help-circle" aria-hidden="true"></i>
+          <div>
+            <span>Quiz Me</span>
+            <small>Test your knowledge</small>
+          </div>
+        </button>
+        <button class="nav-btn" data-mode="explain">
+          <i class="ti ti-bulb" aria-hidden="true"></i>
+          <div>
+            <span>Explain It</span>
+            <small>Break down complex topics</small>
+          </div>
+        </button>
+        <button class="nav-btn" data-mode="flashcard">
+          <i class="ti ti-cards" aria-hidden="true"></i>
+          <div>
+            <span>Flashcards</span>
+            <small>Generate study cards</small>
+          </div>
+        </button>
+        <button class="nav-btn" data-mode="essay">
+          <i class="ti ti-pencil" aria-hidden="true"></i>
+          <div>
+            <span>Essay Help</span>
+            <small>Write &amp; structure better</small>
+          </div>
+        </button>
+      </nav>
+
+      <div id="sidebar-footer">
+        <div id="status-badge">
+          <span class="dot"></span>
+          <span>AI is online</span>
+        </div>
+        <button id="clear-btn" title="Clear chat">
+          <i class="ti ti-trash" aria-hidden="true"></i>
+          Clear chat
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main chat area -->
+    <main id="main">
+      <div id="chat-header">
+        <button id="sidebar-toggle" aria-label="Toggle sidebar">
+          <i class="ti ti-menu-2"></i>
+        </button>
+        <div id="mode-info">
+          <span id="mode-title">General</span>
+          <span id="mode-desc">Open Q&amp;A on any topic</span>
+        </div>
+      </div>
+
+      <div id="chat-window" role="log" aria-live="polite" aria-label="Chat messages">
+        <!-- Messages injected here -->
+      </div>
+
+      <div id="suggestions-bar">
+        <!-- Quick chips injected here -->
+      </div>
+
+      <div id="input-area">
+        <textarea
+          id="user-input"
+          placeholder="Ask anything… (Enter to send, Shift+Enter for new line)"
+          rows="1"
+          aria-label="Your message"
+        ></textarea>
+        <button id="send-btn" aria-label="Send message">
+          <i class="ti ti-send"></i>
+        </button>
+      </div>
+    </main>
+
+  </div>
+
+  <script src="config.js"></script>
+  <script src="bot.js"></script>
+  <script src="ui.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
